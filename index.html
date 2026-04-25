@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi App en la Nube ☁️</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+            text-align: center;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        button {
+            background: #0070f3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0059c9;
+        }
+    </style>
+</head>
+<body>
+    <h1>☁️ ¡Hola desde la nube!</h1>
+    <p>Esta app está desplegada en Vercel.</p>
+    <button onclick="mostrarMensaje()">Presiona aquí</button>
+
+    <script>
+        function mostrarMensaje() {
+            const mensajes = [
+                "¡Estás ejecutando código desde la nube! 🚀",
+                "¡El futuro es serverless! ⚙️",
+                "¡Tu app vive en Vercel! 🌍"
+            ];
+            alert(mensajes[Math.floor(Math.random() * mensajes.length)]);
+        }
+    </script>
+</body>
+</html>
